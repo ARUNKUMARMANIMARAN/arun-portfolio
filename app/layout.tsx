@@ -38,7 +38,6 @@ export const metadata: Metadata = {
   ],
 
   authors: [{ name: "Arun Kumar Manimaran" }],
-
   creator: "Arun Kumar Manimaran",
 
   openGraph: {
@@ -49,6 +48,14 @@ export const metadata: Metadata = {
     siteName: "ARUN.SEC",
     type: "website",
     locale: "en_MY",
+    images: [
+      {
+        url: "/images/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Arun Kumar Manimaran | ARUN.SEC Portfolio",
+      },
+    ],
   },
 
   twitter: {
@@ -56,6 +63,7 @@ export const metadata: Metadata = {
     title: "Arun Kumar Manimaran | ARUN.SEC",
     description:
       "Cybersecurity | Digital Forensics | Server Infrastructure | Software Development",
+    images: ["/images/og-image.png"],
   },
 
   robots: {
